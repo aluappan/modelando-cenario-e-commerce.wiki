@@ -1,3 +1,3 @@
 Welcome to the modelando-cenario-e-commerce wiki!
 
-![Projeto E-comerce](https://user-images.githubusercontent.com/111388066/190037558-10a6dec2-4a4e-470e-8a2d-671f220f5cc4.png)
+![ecommerce refinado](https://user-images.githubusercontent.com/111388066/191254276-646c80ef-efda-47ca-ba36-31170c8f6f1d.png)
